@@ -1,3 +1,3 @@
-# The chart without a CSV
+# GA6: The chart without a CSV
 
-`report.json` records D01 through D12 in whole US dollars. See `extract.txt` for the extraction procedure.
+`report.json` lists the exact whole-dollar USD revenue for all 12 dates in the chart. See `extract.txt` for the reproducible procedure.
